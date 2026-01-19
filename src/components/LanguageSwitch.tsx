@@ -9,7 +9,7 @@ export const LanguageSwitch = () => {
     return (
         <button
             onClick={() => setLang(lang === 'pl' ? 'en' : 'pl')}
-            className="text-sm font-medium tracking-widest hover:text-gray-600 transition-colors uppercase"
+            className="text-sm font-black tracking-widest text-black hover:text-gray-700 transition-colors uppercase"
         >
             {lang}
         </button>
