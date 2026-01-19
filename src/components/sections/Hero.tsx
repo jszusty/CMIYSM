@@ -30,7 +30,7 @@ export const Hero = () => {
                             <h1 className="sr-only">
                                 {t.hero.title}
                             </h1>
-                            <p className="text-xl sm:text-2xl text-gray-500 font-light">
+                            <p className="text-xl sm:text-2xl text-black font-medium text-center italic">
                                 {t.hero.hook}
                             </p>
                             <div className="pt-4">
