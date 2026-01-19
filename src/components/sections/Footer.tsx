@@ -1,0 +1,20 @@
+'use client';
+
+import React from 'react';
+import { Container } from '../ui/Container';
+import { useLang } from '@/context/LangContext';
+
+export const Footer = () => {
+    const { t } = useLang();
+
+    return (
+        <footer className="py-12 bg-white border-t border-gray-100">
+            <Container className="flex flex-col md:flex-row justify-between items-center gap-4 text-sm text-gray-400 font-light">
+                <p>&copy; {new Date().getFullYear()} Catch Me If You See Me. All rights reserved.</p>
+                <div className="flex gap-6">
+                    <a href="mailto:jszust@gmail.com" className="hover:text-black transition-colors">{t.footer.contact}</a>
+                </div>
+            </Container>
+        </footer>
+    );
+};
