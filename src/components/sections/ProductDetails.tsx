@@ -67,7 +67,7 @@ export const ProductDetails = () => {
                     <div className="md:order-2 flex flex-col items-center justify-center p-8 bg-gray-50 text-center space-y-6">
                         <div className="space-y-2">
                             <span className="text-sm uppercase tracking-widest text-gray-400">Total</span>
-                            <div className="text-5xl font-serif">{t.buy.price}</div>
+                            <div className="text-5xl font-serif font-bold text-black">{t.buy.price}</div>
                         </div>
 
                         <Button onClick={handleBuy} disabled={loading} fullWidth>

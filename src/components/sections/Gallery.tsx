@@ -21,7 +21,7 @@ export const Gallery = () => {
 
                 <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
                     {images.map((src, i) => (
-                        <div key={i} className="aspect-square relative grayscale hover:grayscale-0 transition-all duration-500 cursor-pointer overflow-hidden bg-gray-200">
+                        <div key={i} className="aspect-square relative grayscale-0 hover:grayscale transition-all duration-500 cursor-pointer overflow-hidden bg-gray-200">
                             <Image
                                 src={src}
                                 alt={`Gallery image ${i + 1}`}
