@@ -12,35 +12,35 @@ export const Hero = () => {
     return (
         <section className="pt-32 pb-20 sm:pt-40 sm:pb-32 min-h-[90vh] flex items-center">
             <Container>
-                <Container>
-                    <div className="flex flex-col items-center justify-center gap-12 pt-10">
-                        {/* Image - Main Focus */}
-                        <div className="relative w-full max-w-2xl aspect-[723/648] shadow-2xl">
-                            <Image
-                                src="/images/cover.jpeg"
-                                alt="Catch Me If You See Me Album Cover"
-                                fill
-                                className="object-cover"
-                                priority
-                            />
-                        </div>
+                <div className="flex flex-col items-center justify-center gap-12 pt-10">
+                    {/* Image - Main Focus */}
+                    <div className="relative w-full max-w-2xl aspect-[723/648] shadow-2xl">
+                        <Image
+                            src="/images/cover.jpeg"
+                            alt="Catch Me If You See Me Album Cover"
+                            fill
+                            className="object-cover"
+                            priority
+                        />
+                    </div>
 
-                        {/* Text Content - Centered Below */}
-                        <div className="text-center space-y-8 max-w-2xl">
-                            <h1 className="sr-only">
-                                {t.hero.title}
-                            </h1>
-                            <p className="text-xl sm:text-2xl text-black font-medium text-center italic">
+                    {/* Text Content - Centered Below */}
+                    <div className="text-center space-y-8 max-w-2xl">
+                        <h1 className="sr-only">
+                            {t.hero.title}
+                        </h1>
+                        <div className="min-h-[6rem] flex items-center justify-center px-4">
+                            <p className="text-xl sm:text-2xl text-black font-medium text-center italic leading-tight max-w-lg">
                                 {t.hero.hook}
                             </p>
-                            <div className="pt-4">
-                                <Button onClick={() => document.getElementById('buy')?.scrollIntoView({ behavior: 'smooth' })}>
-                                    {t.hero.cta}
-                                </Button>
-                            </div>
+                        </div>
+                        <div className="pt-4">
+                            <Button onClick={() => document.getElementById('buy')?.scrollIntoView({ behavior: 'smooth' })}>
+                                {t.hero.cta}
+                            </Button>
                         </div>
                     </div>
-                </Container>
+                </div>
             </Container>
         </section>
     );

@@ -12,7 +12,7 @@ export async function POST(request: Request) {
         const origin = request.headers.get('origin') || 'http://localhost:3000';
 
         const session = await stripe.checkout.sessions.create({
-            payment_method_types: ['card', 'blik', 'p24'],
+            payment_method_types: ['card', 'blik'],
             line_items: [
                 {
                     price_data: {
@@ -33,7 +33,11 @@ export async function POST(request: Request) {
             locale: locale === 'pl' ? 'pl' : 'en',
             billing_address_collection: 'required',
             shipping_address_collection: {
-                allowed_countries: ['PL', 'DE', 'GB', 'US'], // Add more as needed
+                allowed_countries: [
+                    'PL', 'AT', 'BE', 'BG', 'HR', 'CY', 'CZ', 'DK', 'EE', 'FI', 'FR', 'DE',
+                    'GR', 'HU', 'IE', 'IT', 'LV', 'LT', 'LU', 'MT', 'NL', 'PT', 'RO', 'SK',
+                    'SI', 'ES', 'SE', 'GB', 'US'
+                ], // Add more as needed
             },
             metadata: {
                 language: locale,
