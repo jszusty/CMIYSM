@@ -11,7 +11,10 @@ export const Gallery = () => {
     const images = [
         '/images/sample1.jpg',
         '/images/sample2.jpg',
-        '/images/sample3.jpg'
+        '/images/sample3.jpg',
+        '/images/sample4.jpg',
+        '/images/sample5.jpg',
+        '/images/sample6.jpg'
     ];
 
     return (
