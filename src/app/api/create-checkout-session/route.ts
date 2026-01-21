@@ -6,7 +6,7 @@ export async function POST(request: Request) {
         const body = await request.json();
         const { locale, currency } = body;
 
-        const priceAmount = currency === 'pln' ? 15000 : 5000; // 150.00 PLN or 50.00 EUR
+        const priceAmount = currency === 'pln' ? 15900 : 6500; // 159.00 PLN or 65.00 EUR
         const currencyCode = currency || 'pln';
 
         const origin = request.headers.get('origin') || 'http://localhost:3000';
