@@ -14,8 +14,12 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
+  metadataBase: new URL('https://catchmeifyouseeme.com'),
   title: "Catch Me If You See Me – Wizualne Absurdy i Street Photo Album – Decydujący Moment | Niepozowane Kadry",
   description: "Kolekcja wizualnych absurdów i ulicznych 'mindfucków'. 10 lat, 10 000 km pieszo i momenty, gdy rzeczywistość potyka się o własne nogi. Zamów album fizyczny.",
+  openGraph: {
+    images: '/opengraph-image.jpeg',
+  },
 };
 export default function RootLayout({
   children,
