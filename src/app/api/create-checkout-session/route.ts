@@ -28,6 +28,9 @@ export async function POST(request: Request) {
                 },
             ],
             mode: 'payment',
+            automatic_tax: {
+                enabled: true,
+            },
             success_url: `${origin}/?success=true`,
             cancel_url: `${origin}/?canceled=true`,
             locale: locale === 'pl' ? 'pl' : 'en',
