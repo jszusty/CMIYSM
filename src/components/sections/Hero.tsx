@@ -12,17 +12,16 @@ export const Hero = () => {
     return (
         <section className="pt-32 pb-20 sm:pt-40 sm:pb-32 min-h-[90vh] flex items-center">
             <Container>
-                <div className="flex flex-col items-center justify-center gap-12 pt-10">
+                <div className="flex flex-col items-center justify-center gap-12 pt-10 w-full">
                     {/* Image - Main Focus */}
-                    <div className="relative w-full max-w-2xl aspect-[723/648] shadow-2xl">
-                        <Image
-                            src="/images/cover.jpeg"
-                            alt="Catch Me If You See Me Album Cover"
-                            fill
-                            className="object-cover"
-                            priority
-                        />
-                    </div>
+                    <Image
+                        src="/images/cover.jpeg"
+                        alt="Catch Me If You See Me Album Cover"
+                        width={723}
+                        height={648}
+                        className="w-full max-w-2xl shadow-2xl h-auto"
+                        priority
+                    />
 
                     {/* Text Content - Centered Below */}
                     <div className="text-center space-y-8 max-w-2xl">
