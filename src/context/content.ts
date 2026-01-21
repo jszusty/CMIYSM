@@ -1,5 +1,9 @@
 export const content = {
   pl: {
+    metadata: {
+      title: "Catch Me If You See Me – Wizualne Absurdy i Street Photo Album – Decydujący Moment | Niepozowane Kadry",
+      description: "Kolekcja wizualnych absurdów i ulicznych 'mindfucków'. 10 lat, 10 000 km pieszo i momenty, gdy rzeczywistość potyka się o własne nogi. Zamów album fizyczny.",
+    },
     hero: {
       title: "Catch Me If You See Me",
       hook: "Ulica nie czeka. Złap moment.",
@@ -26,6 +30,10 @@ Przez ostatnią dekadę pokonałem pieszo około 10 000 kilometrów, by wyłapa�
     },
   },
   en: {
+    metadata: {
+      title: "Catch Me If You See Me – Visual Absurdities & Street Photography Album – The Decisive Moment | Candid Shots",
+      description: "A collection of visual absurdities and street 'mindfucks'. 10 years, 10,000 km on foot and moments when reality trips over its own feet. Order the physical album.",
+    },
     hero: {
       title: "Catch Me If You See Me",
       hook: "The street never waits. Catch the moment.",

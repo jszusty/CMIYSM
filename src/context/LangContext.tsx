@@ -2,6 +2,7 @@
 
 import React, { createContext, useContext, useState, ReactNode, useEffect } from 'react';
 import { content, Content } from './content';
+import { MetadataManager } from '@/components/MetadataManager';
 
 type Lang = 'pl' | 'en';
 
@@ -35,7 +36,12 @@ export const LangProvider = ({ children }: { children: ReactNode }) => {
         t: content[lang],
     };
 
-    return <LangContext.Provider value={value}>{children}</LangContext.Provider>;
+    return (
+        <LangContext.Provider value={value}>
+            <MetadataManager />
+            {children}
+        </LangContext.Provider>
+    );
 };
 
 export const useLang = () => {
