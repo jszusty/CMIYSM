@@ -48,6 +48,18 @@ export const AboutAuthor = () => {
                             <h3 className="text-xl font-medium mb-2">{author.activities_title}</h3>
                             <p>{author.activities}</p>
                         </div>
+
+                        {/* Social */}
+                        <div className="mt-12 text-center">
+                            <a
+                                href="https://instagram.com/jacek.szust"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                className="inline-block border-b border-black pb-0.5 text-black hover:opacity-70 transition-opacity"
+                            >
+                                Instagram: @jacek.szust
+                            </a>
+                        </div>
                     </div>
 
                     <div className="w-16 h-px bg-gray-300 mx-auto mt-16"></div>
