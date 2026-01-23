@@ -8,6 +8,16 @@ import { useLang } from '@/context/LangContext';
 export const ProductDetails = () => {
     const { t, lang } = useLang();
     const [loading, setLoading] = useState(false);
+    const [currency, setCurrency] = useState<'pln' | 'eur' | 'usd'>('eur');
+
+    // Update currency when language changes
+    React.useEffect(() => {
+        if (lang === 'pl') {
+            setCurrency('pln');
+        } else {
+            setCurrency('eur'); // Default to EUR for English, but user can change to USD
+        }
+    }, [lang]);
 
     const handleBuy = async () => {
         setLoading(true);
@@ -19,7 +29,7 @@ export const ProductDetails = () => {
                 },
                 body: JSON.stringify({
                     locale: lang,
-                    currency: lang === 'pl' ? 'pln' : 'eur' // simplified logic
+                    currency: currency
                 }),
             });
 
@@ -37,6 +47,12 @@ export const ProductDetails = () => {
         } finally {
             setLoading(false);
         }
+    };
+
+    const getPriceDisplay = () => {
+        if (lang === 'pl') return "159 PLN";
+        if (currency === 'usd') return "85 USD";
+        return "65 EUR";
     };
 
     return (
@@ -65,9 +81,27 @@ export const ProductDetails = () => {
 
                     {/* Price and Action */}
                     <div className="md:order-2 flex flex-col items-center justify-center p-8 bg-gray-50 text-center space-y-6">
-                        <div className="space-y-2">
+                        <div className="space-y-2 flex flex-col items-center">
                             <span className="text-sm uppercase tracking-widest text-gray-400">Total</span>
-                            <div className="text-5xl font-serif font-bold text-black">{t.buy.price}</div>
+                            <div className="text-5xl font-serif font-bold text-black">{getPriceDisplay()}</div>
+
+                            {/* Currency Toggle for English users */}
+                            {lang === 'en' && (
+                                <div className="flex gap-4 mt-2 text-sm">
+                                    <button
+                                        onClick={() => setCurrency('eur')}
+                                        className={`pb-1 border-b-2 transition-colors ${currency === 'eur' ? 'border-black font-semibold text-black' : 'border-transparent text-gray-400 hover:text-gray-600'}`}
+                                    >
+                                        EUR (Europe)
+                                    </button>
+                                    <button
+                                        onClick={() => setCurrency('usd')}
+                                        className={`pb-1 border-b-2 transition-colors ${currency === 'usd' ? 'border-black font-semibold text-black' : 'border-transparent text-gray-400 hover:text-gray-600'}`}
+                                    >
+                                        USD (World)
+                                    </button>
+                                </div>
+                            )}
                         </div>
 
                         <Button onClick={handleBuy} disabled={loading} fullWidth>
