@@ -16,7 +16,7 @@ export const Hero = () => {
                     {/* Image - Main Focus */}
                     <Image
                         src="/images/cover.jpeg"
-                        alt="Catch Me If You See Me Album Cover"
+                        alt="Okładka albumu fotograficznego Catch Me If You See Me"
                         width={723}
                         height={648}
                         className="w-full max-w-2xl shadow-2xl h-auto"

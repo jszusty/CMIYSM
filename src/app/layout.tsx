@@ -15,8 +15,8 @@ const geistMono = Geist_Mono({
 
 export const metadata: Metadata = {
   metadataBase: new URL('https://catchmeifyouseeme.com'),
-  title: "Catch Me If You See Me – Wizualne Absurdy i Street Photo Album – Decydujący Moment | Niepozowane Kadry",
-  description: "Kolekcja wizualnych absurdów i ulicznych 'mindfucków'. 10 lat, 10 000 km pieszo i momenty, gdy rzeczywistość potyka się o własne nogi. Zamów album fizyczny.",
+  title: "Catch Me If You See Me – Album Fotograficzny | Jacek Szust",
+  description: "Limitowana edycja albumu fotograficznego Catch Me If You See Me. Zamów wersję papierową z dostawą do domu. Odkryj historię uwiecznioną na papierze.",
   openGraph: {
     images: '/opengraph-image.jpeg',
   },

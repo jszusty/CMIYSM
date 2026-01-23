@@ -27,7 +27,7 @@ export const Gallery = () => {
                         <div key={i} className="aspect-square relative grayscale-0 hover:grayscale transition-all duration-500 cursor-pointer overflow-hidden bg-gray-200">
                             <Image
                                 src={src}
-                                alt={`Gallery image ${i + 1}`}
+                                alt={`Wnętrze albumu Catch Me If You See Me - podgląd ${i + 1}`}
                                 fill
                                 className="object-cover hover:scale-105 transition-transform duration-700"
                             />

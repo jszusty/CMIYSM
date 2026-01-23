@@ -13,6 +13,30 @@ export const content = {
       description: `Przemierzając miasto, mijamy tysiące historii. Większość jest zwyczajna, ale raz na jakiś czas rzeczywistość potyka się o własne nogi. Ten album to kolekcja właśnie tych potknięć.
 Przez ostatnią dekadę pokonałem pieszo około 10 000 kilometrów, by wyłapać te wizualne absurdy – uliczne "mindfucki", które trwają ułamek sekundy i znikają, zanim zdążysz mrugnąć. Catch Me If You See Me nie jest dokumentacją cierpliwego wyczekiwania w jednym miejscu. To zapis instynktu i spostrzegawczości w ciągłym ruchu. To dowód na to, że najdziwniejsze scenariusze pisze przypadek, a żeby je dostrzec, nie można się zatrzymywać.`,
     },
+    author: {
+      title: "O autorze",
+      name: "Jacek Szust",
+      bio: `Jacek Szust – fotograf uliczny z Wrocławia, który w swojej twórczości łączy inżynierską precyzję z czujną obserwacją miejskiego chaosu. Na co dzień związany z branżą IT, przenosi analityczne spojrzenie na grunt sztuki, szukając w codzienności przede wszystkim momentu, humoru i ironii. Jest członkiem wrocławskiego kolektywu fotograficznego „Z bliska”.
+
+Nie dokumentuje jedynie miejsc, lecz syntetyzuje wizualne konteksty, w których techniczna dyscyplina kadru spotyka się z nieoczywistym, ludzkim gestem.`,
+      achievements_title: "Kluczowe osiągnięcia:",
+      achievements: [
+        {
+          title: "Leica Street Photo",
+          description: "Dwukrotny laureat najważniejszego w Polsce konkursu poświęconego fotografii ulicznej."
+        },
+        {
+          title: "Brussels Street Photography Festival",
+          description: "Dwukrotny laureat prestiżowego międzynarodowego festiwalu w Brukseli."
+        }
+      ],
+      publications_title: "Publikacje:",
+      publications: "Jego fotografie znalazły się w globalnym zestawieniu „100 Great Street Photographs” pod redakcją Davida Gibsona oraz w licznych magazynach branżowych.",
+      exhibitions_title: "Wystawy:",
+      exhibitions: "Prezentował swoje prace w ramach uznanych projektów, takich jak Eastreet czy Street Photography Now.",
+      activities_title: "Działalność:",
+      activities: "Dzieli się wiedzą i doświadczeniem, prowadząc autorskie warsztaty fotografii ulicznej. Uczy rzemiosła, uważności oraz etycznego podejścia do pracy w przestrzeni publicznej. Wierzy, że kluczem do dobrego zdjęcia nie jest sprzęt, lecz „nakarmiony” wiedzą umysł i umiejętność błyskawicznego reagowania na to, co przynosi ulica."
+    },
     gallery: {
       title: "Galeria",
     },
@@ -43,6 +67,30 @@ Przez ostatnią dekadę pokonałem pieszo około 10 000 kilometrów, by wyłapa�
       description: `As we walk through the city, we pass thousands of stories. Most are mundane, but every once in a while, reality trips over its own feet. This album is a collection of those very stumbles.
 Over the last decade, I have walked about 10,000 kilometers to capture these visual absurdities—street "mindfucks" that last a split second and vanish before you can blink. Catch Me If You See Me is not about patiently waiting in one spot. It is a record of instinct and perception in constant motion. It proves that chance writes the strangest scripts, but to see them, you have to keep moving.
 See the moments everyone else walked right past.`,
+    },
+    author: {
+      title: "About the Author",
+      name: "Jacek Szust",
+      bio: `Jacek Szust – a street photographer based in Wrocław, Poland, who blends engineering precision with a keen observation of urban chaos. Working professionally in the IT industry, he brings an analytical eye to his art, searching for the moment, humor, and irony in everyday life. He is a member of the Wrocław-based photographic collective "Z bliska".
+
+He does not merely document places but synthesizes visual contexts where the technical discipline of the frame meets an unexpected human gesture.`,
+      achievements_title: "Key Achievements:",
+      achievements: [
+        {
+          title: "Leica Street Photo",
+          description: "Two-time winner of Poland’s most prestigious street photography competition."
+        },
+        {
+          title: "Brussels Street Photography Festival",
+          description: "Two-time finalist/laureate of the renowned international festival in Brussels."
+        }
+      ],
+      publications_title: "Publications:",
+      publications: "His work has been featured in the global compendium \"100 Great Street Photographs\" edited by David Gibson, as well as in numerous industry magazines.",
+      exhibitions_title: "Exhibitions:",
+      exhibitions: "His photographs have been showcased in recognized projects such as Eastreet and Street Photography Now.",
+      activities_title: "Activities:",
+      activities: "Jacek shares his knowledge and experience by conducting street photography workshops. He teaches craftsmanship, mindfulness, and the ethics of working in public spaces. He believes that the key to a great photograph is not the equipment, but a \"well-fed\" mind and the ability to react instantly to what the street provides."
     },
     gallery: {
       title: "Gallery",
