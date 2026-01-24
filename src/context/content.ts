@@ -47,6 +47,7 @@ Nie dokumentuje jedynie miejsc, lecz syntetyzuje wizualne konteksty, w których 
       paper: "Papier fotograficzny premium",
       price: "159 PLN",
       cta: "Kup Teraz",
+      reprint_notice: "Pierwszy nakład się wyprzedał. Przyjmuję zamówienia na dodruk – wysyłka 11 lutego.",
       shipping_desc: "Darmowa wysyłka na terenie Polski.",
     },
     footer: {
@@ -102,6 +103,7 @@ He does not merely document places but synthesizes visual contexts where the tec
       paper: "Premium photo paper",
       price: "65 EUR",
       cta: "Buy Now",
+      reprint_notice: "First batch sold out. Accepting orders for reprint – shipping February 11th.",
       shipping_desc: "International shipping included.",
     },
     footer: {

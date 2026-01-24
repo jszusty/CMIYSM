@@ -104,6 +104,12 @@ export const ProductDetails = () => {
                             )}
                         </div>
 
+
+                        {/* Sold Out / Reprint Notice */}
+                        <div className="text-sm text-amber-600 font-medium bg-amber-50 px-4 py-2 rounded-md">
+                            {t.buy.reprint_notice}
+                        </div>
+
                         <Button onClick={handleBuy} disabled={loading} fullWidth>
                             {loading ? 'Processing...' : t.buy.cta}
                         </Button>
