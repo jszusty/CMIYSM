@@ -82,7 +82,8 @@ export async function POST(request: Request) {
                         : "Thank you for your purchase! We will ship your album soon.",
                 }
             },
-            success_url: `${origin}/?success=true`,
+            allow_promotion_codes: true,
+            success_url: `${origin}/?success=true&session_id={CHECKOUT_SESSION_ID}`,
             cancel_url: `${origin}/?canceled=true`,
             locale: locale === 'pl' ? 'pl' : 'en',
             billing_address_collection: 'required',
