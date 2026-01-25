@@ -1,5 +1,6 @@
 import { NextResponse } from 'next/server';
 import { stripe } from '@/lib/stripe';
+import Stripe from 'stripe';
 
 export async function POST(request: Request) {
     try {
@@ -35,6 +36,21 @@ export async function POST(request: Request) {
 
         const origin = request.headers.get('origin') || 'http://localhost:3000';
 
+        // 3. Define Custom Fields (e.g. InPost Paczkomat)
+        const customFields: Stripe.Checkout.SessionCreateParams.CustomField[] = [];
+
+        if (selectedCurrency === 'pln') {
+            customFields.push({
+                key: 'paczkomat_code',
+                label: {
+                    type: 'custom',
+                    custom: 'Numer Paczkomatu (np. WAW20N)',
+                },
+                type: 'text',
+                optional: true,
+            });
+        }
+
         const session = await stripe.checkout.sessions.create({
             payment_method_types: config.payment_methods,
             line_items: [
@@ -52,8 +68,19 @@ export async function POST(request: Request) {
                 },
             ],
             mode: 'payment',
+
+            custom_fields: customFields,
+
             automatic_tax: {
                 enabled: true,
+            },
+            invoice_creation: {
+                enabled: true,
+                invoice_data: {
+                    footer: selectedCurrency === 'pln'
+                        ? "Dziękuję! Jeśli wybrano Paczkomat, a nie podano go w zamówieniu, proszę o info mailowo."
+                        : "Thank you for your purchase! We will ship your album soon.",
+                }
             },
             success_url: `${origin}/?success=true`,
             cancel_url: `${origin}/?canceled=true`,
