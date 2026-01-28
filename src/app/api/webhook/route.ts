@@ -3,6 +3,7 @@ import { NextResponse } from 'next/server';
 import { stripe } from '@/lib/stripe';
 import { db } from '@/lib/firebase';
 import { sendOrderNotification } from '@/lib/email';
+import { createInvoice } from '@/lib/fakturownia';
 import Stripe from 'stripe';
 
 export async function POST(req: Request) {
@@ -46,6 +47,9 @@ export async function POST(req: Request) {
                 currency: session.currency,
                 customerDetails: session.customer_details,
             });
+
+            // Create Invoice in Fakturownia
+            await createInvoice(session);
 
         } catch (error) {
             console.error('Error processing order:', error);
