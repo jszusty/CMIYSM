@@ -109,6 +109,31 @@ export async function createInvoice(session: Stripe.Checkout.Session) {
 
         const data = await response.json();
         console.log('Fakturownia Invoice Created:', data.id);
+
+        // Send Invoice via Email
+        if (invoiceData.buyer_email && data.id) {
+            try {
+                const emailResponse = await fetch(`https://${domain}/invoices/${data.id}/send_by_email.json`, {
+                    method: 'POST',
+                    headers: {
+                        'Accept': 'application/json',
+                        'Content-Type': 'application/json',
+                    },
+                    body: JSON.stringify({
+                        api_token: token,
+                    })
+                });
+
+                if (emailResponse.ok) {
+                    console.log(`Invoice ${data.id} sent to ${invoiceData.buyer_email}`);
+                } else {
+                    console.error('Failed to send invoice email:', await emailResponse.text());
+                }
+            } catch (emailErr) {
+                console.error('Error sending invoice email:', emailErr);
+            }
+        }
+
         return data;
     } catch (error) {
         console.error('Error creating invoice in Fakturownia:', error);
