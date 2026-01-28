@@ -74,6 +74,9 @@ export async function POST(request: Request) {
             automatic_tax: {
                 enabled: true,
             },
+            tax_id_collection: {
+                enabled: true,
+            },
             invoice_creation: {
                 enabled: true,
                 invoice_data: {
