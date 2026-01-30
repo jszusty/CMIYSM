@@ -26,7 +26,7 @@ export const metadata: Metadata = {
     siteName: 'Jacek Szust Photography',
     images: [
       {
-        url: 'https://www.catchmeifyouseeme.com/opengraph-image.jpeg',
+        url: 'https://www.catchmeifyouseeme.com/og-image.jpg',
         width: 1200,
         height: 630,
         alt: 'Okładka albumu Catch Me If You See Me',
@@ -41,7 +41,7 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     title: 'Catch Me If You See Me – Album',
     description: 'Album fotograficzny laureata konkursów Leica. Zobacz więcej.',
-    images: ['https://www.catchmeifyouseeme.com/opengraph-image.jpeg'],
+    images: ['https://www.catchmeifyouseeme.com/og-image.jpg'],
   },
 };
 export default function RootLayout({
