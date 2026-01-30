@@ -16,7 +16,7 @@ export const Navbar = () => {
                     CATCH ME IF YOU SEE ME
                 </Link>
                 <div className="flex items-center gap-8">
-                    <a href="#buy" className="hidden sm:block text-sm font-medium text-gray-900 hover:text-black transition-colors">
+                    <a href="/#buy" className="hidden sm:block text-sm font-medium text-gray-900 hover:text-black transition-colors">
                         {t.buy.cta}
                     </a>
                     <LanguageSwitch />
