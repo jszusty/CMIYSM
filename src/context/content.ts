@@ -102,7 +102,7 @@ He does not merely document places but synthesizes visual contexts where the tec
       pairs_title: "Matched Pairs",
       pairs_text: `This is not a random collection of photos. The images are arranged to react to one another. Sometimes connected by color, other times by situation. Two photos side by side create a new story and a joke invisible when viewed separately. It is a game of associations.`,
       quality_title: "Paper & Inspiration",
-      quality_text: `This is a specifically published **street photography album**. Hardcover, premium paper, and print that brings out the details. If you are looking for a **gift for a photographer** or simply inspiration to observe the city more closely – this book is for you.`,
+      quality_text: `This is a specifically published <strong>street photography album</strong>. Hardcover, premium paper, and print that brings out the details. If you are looking for a **gift for a photographer** or simply inspiration to observe the city more closely – this book is for you.`,
     },
     buy: {
       title: "Specification",
