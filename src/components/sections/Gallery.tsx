@@ -39,22 +39,16 @@ export const Gallery = () => {
                     <div className="grid gap-8 md:grid-cols-2">
                         {/* Blok 1: O parach */}
                         <div>
-                            <h3 className="text-xl font-bold mb-3">Zdjęcia dobrane w pary</h3>
+                            <h3 className="text-xl font-bold mb-3">{t.gallery.pairs_title}</h3>
                             <p className="text-lg leading-relaxed text-gray-700">
-                                To nie jest losowy zbiór fotek. Zdjęcia ułożyłem tak, żeby na siebie reagowały.
-                                Czasem łączy je kolor, czasem sytuacja. Dwa zdjęcia obok siebie tworzą nową historię i żart,
-                                którego nie widać, gdy patrzysz na nie osobno. To gra w skojarzenia.
+                                {t.gallery.pairs_text}
                             </p>
                         </div>
 
                         {/* Blok 2: O wykonaniu i prezencie */}
                         <div>
-                            <h3 className="text-xl font-bold mb-3">Papier i inspiracja</h3>
-                            <p className="text-lg leading-relaxed text-gray-700">
-                                To konkretnie wydany <strong>album fotografii ulicznej</strong>. Twarda oprawa,
-                                porządny papier i druk, który wyciąga detale. Jeśli szukasz <strong>prezentu dla fotografa</strong>{' '}
-                                lub po prostu inspiracji, by zacząć uważniej obserwować miasto – ta książka jest dla Ciebie.
-                            </p>
+                            <h3 className="text-xl font-bold mb-3">{t.gallery.quality_title}</h3>
+                            <p className="text-lg leading-relaxed text-gray-700" dangerouslySetInnerHTML={{ __html: t.gallery.quality_text }} />
                         </div>
                     </div>
                 </div>
