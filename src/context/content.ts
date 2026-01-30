@@ -56,6 +56,8 @@ Nie dokumentuje jedynie miejsc, lecz syntetyzuje wizualne konteksty, w których 
     },
     footer: {
       contact: "Kontakt",
+      terms: "Regulamin",
+      privacy: "Polityka Prywatności",
     },
   },
   en: {
@@ -116,6 +118,8 @@ He does not merely document places but synthesizes visual contexts where the tec
     },
     footer: {
       contact: "Contact",
+      terms: "Terms of Service",
+      privacy: "Privacy Policy",
     },
   },
 };

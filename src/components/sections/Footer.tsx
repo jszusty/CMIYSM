@@ -16,6 +16,8 @@ export const Footer = () => {
                     Jacek Szust. All rights reserved.
                 </p>
                 <div className="flex gap-6">
+                    <a href="/privacy" className="hover:text-black transition-colors">{t.footer.privacy}</a>
+                    <a href="/terms" className="hover:text-black transition-colors">{t.footer.terms}</a>
                     <a href="https://instagram.com/jacek.szust" target="_blank" rel="noopener noreferrer" className="hover:text-black transition-colors">Instagram</a>
                     <a href="mailto:jszust@gmail.com" className="hover:text-black transition-colors">{t.footer.contact}</a>
                 </div>
