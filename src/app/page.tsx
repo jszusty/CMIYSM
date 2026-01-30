@@ -21,6 +21,44 @@ export default function Home() {
       <ProductDetails />
       <AboutAuthor />
       <Footer />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify({
+            "@context": "https://schema.org",
+            "@type": "Book",
+            "name": "Catch Me If You See Me",
+            "author": {
+              "@type": "Person",
+              "name": "Jacek Szust"
+            },
+            "url": "https://catchmeifyouseeme.com",
+            "offers": [
+              {
+                "@type": "Offer",
+                "price": "159.00",
+                "priceCurrency": "PLN",
+                "availability": "https://schema.org/InStock",
+                "url": "https://catchmeifyouseeme.com"
+              },
+              {
+                "@type": "Offer",
+                "price": "65.00",
+                "priceCurrency": "EUR",
+                "availability": "https://schema.org/InStock",
+                "url": "https://catchmeifyouseeme.com"
+              },
+              {
+                "@type": "Offer",
+                "price": "85.00",
+                "priceCurrency": "USD",
+                "availability": "https://schema.org/InStock",
+                "url": "https://catchmeifyouseeme.com"
+              }
+            ]
+          })
+        }}
+      />
     </main>
   );
 }
