@@ -52,7 +52,7 @@ export const Gallery = () => {
                             <h3 className="text-xl font-bold mb-3">Papier i inspiracja</h3>
                             <p className="text-lg leading-relaxed text-gray-700">
                                 To konkretnie wydany <strong>album fotografii ulicznej</strong>. Twarda oprawa,
-                                porządny papier i druk, który wyciąga detale. Jeśli szukasz <strong>prezentu dla fotografa</strong>
+                                porządny papier i druk, który wyciąga detale. Jeśli szukasz <strong>prezentu dla fotografa</strong>{' '}
                                 lub po prostu inspiracji, by zacząć uważniej obserwować miasto – ta książka jest dla Ciebie.
                             </p>
                         </div>
