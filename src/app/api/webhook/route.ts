@@ -27,29 +27,34 @@ export async function POST(req: Request) {
         const session = event.data.object as Stripe.Checkout.Session;
 
         try {
+            // Retrieve session again to expand customer_details.tax_ids
+            const sessionExpanded = await stripe.checkout.sessions.retrieve(session.id, {
+                expand: ['customer_details.tax_ids'],
+            });
+
             // Save order to Firestore
             const orderRef = await db.collection('orders').add({
-                stripeSessionId: session.id,
-                amountTotal: session.amount_total,
-                currency: session.currency,
-                status: session.payment_status,
-                customerDetails: session.customer_details,
+                stripeSessionId: sessionExpanded.id,
+                amountTotal: sessionExpanded.amount_total,
+                currency: sessionExpanded.currency,
+                status: sessionExpanded.payment_status,
+                customerDetails: sessionExpanded.customer_details,
                 createdAt: new Date(), // Use server timestamp in real app
-                language: session.metadata?.language || 'en',
+                language: sessionExpanded.metadata?.language || 'en',
             });
 
             console.log(`Order saved with ID: ${orderRef.id}`);
 
             // Send Email Notification
             await sendOrderNotification({
-                id: session.id, // Use session ID or Firestore ID
-                amountTotal: session.amount_total,
-                currency: session.currency,
-                customerDetails: session.customer_details,
+                id: sessionExpanded.id, // Use session ID or Firestore ID
+                amountTotal: sessionExpanded.amount_total,
+                currency: sessionExpanded.currency,
+                customerDetails: sessionExpanded.customer_details,
             });
 
             // Create Invoice in Fakturownia
-            await createInvoice(session);
+            await createInvoice(sessionExpanded);
 
         } catch (error) {
             console.error('Error processing order:', error);
