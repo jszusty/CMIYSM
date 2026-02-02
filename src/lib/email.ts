@@ -9,6 +9,10 @@ export const transporter = nodemailer.createTransport({
 });
 
 export const sendOrderNotification = async (orderData: any) => {
+    // Extract Paczkomat if present
+    const paczkomatField = orderData.customFields?.find((f: any) => f.key === 'paczkomat_code');
+    const paczkomatValue = paczkomatField ? paczkomatField.text?.value || paczkomatField.text : null;
+
     const mailOptions = {
         from: process.env.EMAIL_USER,
         to: 'jszust@gmail.com',
@@ -29,6 +33,8 @@ export const sendOrderNotification = async (orderData: any) => {
       ${orderData.customerDetails.address.city}
       ${orderData.customerDetails.address.postal_code}
       ${orderData.customerDetails.address.country}
+
+      ${paczkomatValue ? `PACZKOMAT: ${paczkomatValue}` : ''}
     `,
     };
 
