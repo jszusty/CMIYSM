@@ -18,6 +18,10 @@ interface FakturowniaInvoice {
     buyer_name: string | null;
     buyer_email: string | null;
     buyer_tax_no: string | null;
+    buyer_street?: string | null;
+    buyer_post_code?: string | null;
+    buyer_city?: string | null;
+    buyer_country?: string | null;
     positions: FakturowniaPosition[];
     status: string;
     currency: string;
@@ -50,6 +54,8 @@ export async function createInvoice(session: Stripe.Checkout.Session) {
         }
     }
 
+    const address = session.customer_details?.address;
+
     const invoiceData: FakturowniaInvoice = {
         kind: 'vat',
         number: null,
@@ -61,6 +67,10 @@ export async function createInvoice(session: Stripe.Checkout.Session) {
         buyer_name: session.customer_details?.name || session.customer_details?.email || 'Klient',
         buyer_email: session.customer_details?.email || null,
         buyer_tax_no: buyerTaxNo,
+        buyer_street: address?.line1,
+        buyer_post_code: address?.postal_code,
+        buyer_city: address?.city,
+        buyer_country: address?.country,
         positions: positions,
         status: 'paid',
         currency: (session.currency || 'pln').toUpperCase(),
