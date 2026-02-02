@@ -15,6 +15,10 @@ interface FakturowniaInvoice {
     payment_to: string;
     seller_name: string;
     seller_tax_no: string;
+    seller_street?: string | null;
+    seller_post_code?: string | null;
+    seller_city?: string | null;
+    seller_country?: string | null;
     buyer_name: string | null;
     buyer_email: string | null;
     buyer_tax_no: string | null;
@@ -64,6 +68,10 @@ export async function createInvoice(session: Stripe.Checkout.Session) {
         payment_to: today,
         seller_name: process.env.FAKTUROWNIA_SELLER_NAME || "Fiksit Jacek Szust",
         seller_tax_no: process.env.FAKTUROWNIA_SELLER_TAX_NO || "8992307383",
+        seller_street: "ul. Jagodowa 4",
+        seller_post_code: "53-007",
+        seller_city: "Wrocław",
+        seller_country: "PL",
         buyer_name: session.customer_details?.name || session.customer_details?.email || 'Klient',
         buyer_email: session.customer_details?.email || null,
         buyer_tax_no: buyerTaxNo,
