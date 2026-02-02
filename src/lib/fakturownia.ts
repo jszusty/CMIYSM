@@ -56,7 +56,7 @@ export async function createInvoice(session: Stripe.Checkout.Session) {
         sell_date: today,
         issue_date: today,
         payment_to: today,
-        seller_name: process.env.FAKTUROWNIA_SELLER_NAME || "Jacek Szust",
+        seller_name: process.env.FAKTUROWNIA_SELLER_NAME || "Fiksit Jacek Szust",
         seller_tax_no: process.env.FAKTUROWNIA_SELLER_TAX_NO || "8992307383",
         buyer_name: session.customer_details?.name || session.customer_details?.email || 'Klient',
         buyer_email: session.customer_details?.email || null,
