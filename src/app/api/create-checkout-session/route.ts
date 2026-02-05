@@ -77,14 +77,14 @@ export async function POST(request: Request) {
             tax_id_collection: {
                 enabled: true,
             },
-            invoice_creation: {
-                enabled: true,
-                invoice_data: {
-                    footer: selectedCurrency === 'pln'
-                        ? "Dziękuję! Jeśli wybrano Paczkomat, a nie podano go w zamówieniu, proszę o info mailowo."
-                        : "Thank you for your purchase! We will ship your album soon.",
-                }
-            },
+            // invoice_creation: {
+            //     enabled: true,
+            //     invoice_data: {
+            //         footer: selectedCurrency === 'pln'
+            //             ? "Dziękuję! Jeśli wybrano Paczkomat, a nie podano go w zamówieniu, proszę o info mailowo."
+            //             : "Thank you for your purchase! We will ship your album soon.",
+            //     }
+            // },
             allow_promotion_codes: true,
             success_url: `${origin}/?success=true&session_id={CHECKOUT_SESSION_ID}`,
             cancel_url: `${origin}/?canceled=true`,
