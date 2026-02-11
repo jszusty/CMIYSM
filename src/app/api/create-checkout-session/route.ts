@@ -70,6 +70,9 @@ export async function POST(request: Request) {
             mode: 'payment',
 
             custom_fields: customFields,
+            phone_number_collection: {
+                enabled: true,
+            },
 
             automatic_tax: {
                 enabled: true,
