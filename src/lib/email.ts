@@ -24,15 +24,16 @@ export const sendOrderNotification = async (orderData: any) => {
       ID: ${orderData.id}
       Kwota: ${orderData.amountTotal / 100} ${orderData.currency}
       
-      Klient:
+      Klient (Płatnik):
       ${orderData.customerDetails.name}
       ${orderData.customerDetails.email}
       
-      Adres:
-      ${orderData.customerDetails.address.line1}
-      ${orderData.customerDetails.address.city}
-      ${orderData.customerDetails.address.postal_code}
-      ${orderData.customerDetails.address.country}
+      Adres Wysyłki:
+      ${orderData.shippingDetails?.name || orderData.customerDetails.name}
+      ${orderData.shippingDetails?.address?.line1 || orderData.customerDetails.address.line1}
+      ${orderData.shippingDetails?.address?.city || orderData.customerDetails.address.city}
+      ${orderData.shippingDetails?.address?.postal_code || orderData.customerDetails.address.postal_code}
+      ${orderData.shippingDetails?.address?.country || orderData.customerDetails.address.country}
 
       ${paczkomatValue ? `PACZKOMAT: ${paczkomatValue}` : ''}
     `,

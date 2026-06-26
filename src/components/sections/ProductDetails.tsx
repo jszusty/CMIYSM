@@ -50,9 +50,9 @@ export const ProductDetails = () => {
     };
 
     const getPriceDisplay = () => {
-        if (lang === 'pl') return "159 PLN";
-        if (currency === 'usd') return "85 USD";
-        return "65 EUR";
+        if (lang === 'pl') return "229 PLN";
+        if (currency === 'usd') return "119 USD";
+        return "89 EUR";
     };
 
     return (

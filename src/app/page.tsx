@@ -36,21 +36,21 @@ export default function Home() {
             "offers": [
               {
                 "@type": "Offer",
-                "price": "159.00",
+                "price": "229.00",
                 "priceCurrency": "PLN",
                 "availability": "https://schema.org/InStock",
                 "url": "https://catchmeifyouseeme.com"
               },
               {
                 "@type": "Offer",
-                "price": "65.00",
+                "price": "89.00",
                 "priceCurrency": "EUR",
                 "availability": "https://schema.org/InStock",
                 "url": "https://catchmeifyouseeme.com"
               },
               {
                 "@type": "Offer",
-                "price": "85.00",
+                "price": "119.00",
                 "priceCurrency": "USD",
                 "availability": "https://schema.org/InStock",
                 "url": "https://catchmeifyouseeme.com"

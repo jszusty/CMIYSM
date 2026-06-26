@@ -10,12 +10,12 @@ export async function POST(request: Request) {
         // 1. CONFIGURATION
         const PRICING_CONFIG: Record<string, any> = {
             pln: {
-                amount: 15900, // 159.00 PLN
+                amount: 22900, // 229.00 PLN
                 allowed_countries: ['PL'],
                 payment_methods: ['card', 'blik'],
             },
             eur: {
-                amount: 6500, // 65.00 EUR
+                amount: 8900, // 89.00 EUR
                 allowed_countries: [
                     'AT', 'BE', 'BG', 'HR', 'CY', 'CZ', 'DK', 'EE', 'FI', 'FR', 'DE',
                     'GR', 'HU', 'IE', 'IT', 'LV', 'LT', 'LU', 'MT', 'NL', 'PT', 'RO', 'SK',
@@ -24,7 +24,7 @@ export async function POST(request: Request) {
                 payment_methods: ['card'], // BLIK is PLN only
             },
             usd: {
-                amount: 8500, // 85.00 USD
+                amount: 11900, // 119.00 USD
                 allowed_countries: ['US', 'CA', 'AU', 'GB'],
                 payment_methods: ['card'],
             }

@@ -39,6 +39,7 @@ export async function POST(req: Request) {
                 currency: sessionExpanded.currency,
                 status: sessionExpanded.payment_status,
                 customerDetails: sessionExpanded.customer_details,
+                shippingDetails: sessionExpanded.shipping_details,
                 customFields: sessionExpanded.custom_fields || [], // Save custom fields (Paczkomat)
                 createdAt: new Date(), // Use server timestamp in real app
                 language: sessionExpanded.metadata?.language || 'en',
@@ -52,6 +53,7 @@ export async function POST(req: Request) {
                 amountTotal: sessionExpanded.amount_total,
                 currency: sessionExpanded.currency,
                 customerDetails: sessionExpanded.customer_details,
+                shippingDetails: sessionExpanded.shipping_details,
                 customFields: sessionExpanded.custom_fields, // Pass custom fields to email
             });
 
