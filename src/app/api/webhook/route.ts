@@ -38,8 +38,8 @@ export async function POST(req: Request) {
                 amountTotal: sessionExpanded.amount_total,
                 currency: sessionExpanded.currency,
                 status: sessionExpanded.payment_status,
-                customerDetails: sessionExpanded.customer_details,
-                shippingDetails: (sessionExpanded as any).shipping_details,
+                customerDetails: sessionExpanded.customer_details || null,
+                shippingDetails: (sessionExpanded as any).shipping_details || (sessionExpanded as any).shipping || null,
                 customFields: sessionExpanded.custom_fields || [], // Save custom fields (Paczkomat)
                 createdAt: new Date(), // Use server timestamp in real app
                 language: sessionExpanded.metadata?.language || 'en',
@@ -52,9 +52,9 @@ export async function POST(req: Request) {
                 id: sessionExpanded.id, // Use session ID or Firestore ID
                 amountTotal: sessionExpanded.amount_total,
                 currency: sessionExpanded.currency,
-                customerDetails: sessionExpanded.customer_details,
-                shippingDetails: (sessionExpanded as any).shipping_details,
-                customFields: sessionExpanded.custom_fields, // Pass custom fields to email
+                customerDetails: sessionExpanded.customer_details || null,
+                shippingDetails: (sessionExpanded as any).shipping_details || (sessionExpanded as any).shipping || null,
+                customFields: sessionExpanded.custom_fields || [], // Pass custom fields to email
             });
 
             // Create Invoice in Fakturownia
