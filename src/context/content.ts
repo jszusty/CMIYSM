@@ -2,7 +2,7 @@ export const content = {
   pl: {
     metadata: {
       title: "Catch Me If You See Me – Wizualne Absurdy i Street Photo Album – Decydujący Moment | Niepozowane Kadry",
-      description: "Kolekcja wizualnych absurdów i ulicznych 'mindfucków'. 10 lat, 10 000 km pieszo i momenty, gdy rzeczywistość potyka się o własne nogi. Zamów album.",
+      description: "Kolekcja wizualnych absurdów i ulicznych 'mindfucków'. 10 lat, 10 000 km pieszo i momenty, gdy rzeczywistość potyka się o własne nogi.",
     },
     hero: {
       title: "Catch Me If You See Me",
@@ -53,6 +53,9 @@ Nie dokumentuje jedynie miejsc, lecz syntetyzuje wizualne konteksty, w których 
       cta: "Kup Teraz",
       reprint_notice: "Uwaga, możliwe opóźnienie wysyłki do 2-3 tygodni z powodu dużej ilości zamówień.",
       shipping_desc: "Darmowa wysyłka na terenie Polski.",
+      nav: "Album",
+      paused_title: "Sprzedaż zawieszona",
+      paused_text: "Sprzedaż albumu jest obecnie zawieszona. Dziękuję za zainteresowanie!",
     },
     footer: {
       contact: "Kontakt",
@@ -63,7 +66,7 @@ Nie dokumentuje jedynie miejsc, lecz syntetyzuje wizualne konteksty, w których 
   en: {
     metadata: {
       title: "Catch Me If You See Me – Visual Absurdities & Street Photography Album – The Decisive Moment | Candid Shots",
-      description: "A collection of visual absurdities and street 'mindfucks'. 10 years, 10,000 km on foot and moments when reality trips over its own feet. Order the album.",
+      description: "A collection of visual absurdities and street 'mindfucks'. 10 years, 10,000 km on foot and moments when reality trips over its own feet.",
     },
     hero: {
       title: "Catch Me If You See Me",
@@ -115,6 +118,9 @@ He does not merely document places but synthesizes visual contexts where the tec
       cta: "Buy Now",
       reprint_notice: "Shipping time may be extended up to 2-3 weeks due to high order volume. Sorry in advance.",
       shipping_desc: "International shipping included.",
+      nav: "Album",
+      paused_title: "Sales paused",
+      paused_text: "Album sales are currently suspended. Thank you for your interest!",
     },
     footer: {
       contact: "Contact",

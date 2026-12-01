@@ -4,6 +4,7 @@ import React from 'react';
 import { Container } from '../ui/Container';
 import { LanguageSwitch } from '../LanguageSwitch';
 import Link from 'next/link';
+import { SALES_ENABLED } from '@/lib/sales';
 import { useLang } from '@/context/LangContext';
 
 export const Navbar = () => {
@@ -17,7 +18,7 @@ export const Navbar = () => {
                 </Link>
                 <div className="flex items-center gap-8">
                     <a href="/#buy" className="hidden sm:block text-sm font-medium text-gray-900 hover:text-black transition-colors">
-                        {t.buy.cta}
+                        {SALES_ENABLED ? t.buy.cta : t.buy.nav}
                     </a>
                     <LanguageSwitch />
                 </div>

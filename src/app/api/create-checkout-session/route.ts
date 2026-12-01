@@ -1,8 +1,13 @@
 import { NextResponse } from 'next/server';
 import { stripe } from '@/lib/stripe';
 import Stripe from 'stripe';
+import { SALES_ENABLED } from '@/lib/sales';
 
 export async function POST(request: Request) {
+    if (!SALES_ENABLED) {
+        return NextResponse.json({ error: 'Album sales are currently suspended.' }, { status: 403 });
+    }
+
     try {
         const body = await request.json();
         const { locale, currency } = body;

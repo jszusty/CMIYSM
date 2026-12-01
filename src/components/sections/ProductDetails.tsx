@@ -4,6 +4,7 @@ import React, { useState } from 'react';
 import { Container } from '../ui/Container';
 import { Button } from '../ui/Button';
 import { useLang } from '@/context/LangContext';
+import { SALES_ENABLED } from '@/lib/sales';
 
 export const ProductDetails = () => {
     const { t, lang } = useLang();
@@ -20,6 +21,7 @@ export const ProductDetails = () => {
     }, [lang]);
 
     const handleBuy = async () => {
+        if (!SALES_ENABLED) return;
         setLoading(true);
         try {
             const response = await fetch('/api/create-checkout-session', {
@@ -105,18 +107,32 @@ export const ProductDetails = () => {
                         </div>
 
 
-                        {/* Sold Out / Reprint Notice */}
-                        <div className="text-sm text-amber-600 font-medium bg-amber-50 px-4 py-2 rounded-md">
-                            {t.buy.reprint_notice}
-                        </div>
+                        {SALES_ENABLED ? (
+                            <>
+                                {/* Sold Out / Reprint Notice */}
+                                <div className="text-sm text-amber-600 font-medium bg-amber-50 px-4 py-2 rounded-md">
+                                    {t.buy.reprint_notice}
+                                </div>
 
-                        <Button onClick={handleBuy} disabled={loading} fullWidth>
-                            {loading ? 'Processing...' : t.buy.cta}
-                        </Button>
+                                <Button onClick={handleBuy} disabled={loading} fullWidth>
+                                    {loading ? 'Processing...' : t.buy.cta}
+                                </Button>
 
-                        <div className="flex gap-2 justify-center text-xs text-gray-400">
-                            <span>Secure payment via Stripe</span>
-                        </div>
+                                <div className="flex gap-2 justify-center text-xs text-gray-400">
+                                    <span>Secure payment via Stripe</span>
+                                </div>
+                            </>
+                        ) : (
+                            <>
+                                <div className="text-sm text-gray-700 font-medium bg-gray-100 px-4 py-3 rounded-md">
+                                    {t.buy.paused_text}
+                                </div>
+
+                                <Button disabled fullWidth aria-disabled="true">
+                                    {t.buy.paused_title}
+                                </Button>
+                            </>
+                        )}
                     </div>
 
                 </div>
